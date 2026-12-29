@@ -22,7 +22,7 @@ export function GithubTelemetry({
   profile: ProfileData;
 }) {
   return (
-    <section id="github" className="py-20 sm:py-24 scroll-mt-16">
+    <section id="github" className="py-16 sm:py-24 w-full max-w-full overflow-x-clip scroll-mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <Reveal>
           <SectionBanner
@@ -116,7 +116,7 @@ export function GithubTelemetry({
           </Reveal>
 
           {/* Live Repo Grid */}
-          <Reveal direction="right" delay={100} className="lg:col-span-8 grid sm:grid-cols-2 gap-4">
+          <Reveal direction="right" delay={100} className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4 w-full min-w-0">
             {data.live && data.repos.length > 0 ? (
               data.repos.map((repo) => (
                 <a
@@ -124,23 +124,23 @@ export function GithubTelemetry({
                   href={repo.html_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="pixel-panel pixel-panel-hover p-5 flex flex-col gap-3 group"
+                  className="pixel-panel pixel-panel-hover p-4 sm:p-5 flex flex-col gap-3 group min-w-0 max-w-full overflow-hidden"
                 >
-                  <div className="flex items-start justify-between gap-2">
-                    <div className="flex items-center gap-2 min-w-0">
+                  <div className="flex items-start justify-between gap-2 min-w-0">
+                    <div className="flex items-center gap-2 min-w-0 flex-1">
                       <BookOpen className="w-4 h-4 text-accent shrink-0" />
-                      <h3 className="font-mono text-sm font-bold text-ink group-hover:text-accent transition-colors truncate">
+                      <h3 className="font-mono text-sm font-bold text-ink group-hover:text-accent transition-colors truncate min-w-0">
                         {repo.name}
                       </h3>
                     </div>
-                    <ExternalLink className="w-3.5 h-3.5 text-ink-muted group-hover:text-cyan-pixel shrink-0" />
+                    <ExternalLink className="w-3.5 h-3.5 text-ink-muted group-hover:text-cyan-pixel shrink-0 mt-0.5" />
                   </div>
 
                   <p className="text-xs text-ink-muted leading-relaxed line-clamp-2 flex-1">
                     {repo.description || "AI / ML engineering repository on GitHub."}
                   </p>
 
-                  <div className="flex items-center justify-between text-[11px] font-mono text-ink-muted pt-2 border-t-2 border-border-pixel/50">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-ink-muted pt-2 border-t-2 border-border-pixel/50">
                     <div className="flex items-center gap-3">
                       {repo.language && (
                         <span className="inline-flex items-center gap-1 text-cyan-pixel">
@@ -177,9 +177,9 @@ export function GithubTelemetry({
                   href={profile.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="pixel-btn bg-accent text-accent-ink px-4 py-2 font-pixel text-[9px] inline-flex items-center gap-2"
+                  className="pixel-btn bg-accent text-accent-ink px-4 py-2 font-pixel text-[9px] inline-flex items-center gap-2 max-w-full"
                 >
-                  <span>OPEN GITHUB.COM/{profile.handle.toUpperCase()}</span>
+                  <span>OPEN GITHUB</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>

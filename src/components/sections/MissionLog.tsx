@@ -6,7 +6,7 @@ import type { ExperienceItem } from "@/lib/content";
 
 export function MissionLog({ experience }: { experience: ExperienceItem[] }) {
   return (
-    <section id="experience" className="py-20 sm:py-24 scroll-mt-16">
+    <section id="experience" className="py-16 sm:py-24 w-full max-w-full overflow-x-clip scroll-mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <Reveal>
           <SectionBanner

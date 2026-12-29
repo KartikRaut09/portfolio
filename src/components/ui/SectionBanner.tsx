@@ -36,7 +36,7 @@ export function SectionBanner({
         </span>
         <span className="h-[3px] flex-1 bg-border-pixel/70" />
       </div>
-      <h2 className="font-pixel text-xl sm:text-2xl md:text-3xl leading-snug text-ink tracking-tight">
+      <h2 className="font-pixel text-[15px] sm:text-2xl md:text-3xl leading-relaxed sm:leading-snug text-ink tracking-tight break-words">
         {title}
       </h2>
       {subtitle && (

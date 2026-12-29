@@ -31,7 +31,7 @@ export function ContactPortal({
   };
 
   return (
-    <section id="contact" className="py-20 sm:py-24 scroll-mt-16">
+    <section id="contact" className="py-16 sm:py-24 w-full max-w-full overflow-x-clip scroll-mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <Reveal>
           <SectionBanner
@@ -113,17 +113,17 @@ export function ContactPortal({
               scripts, and hackathon submissions.
             </p>
 
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-2">
               <PixelButton
                 href={profile.github}
                 target="_blank"
                 variant="amber"
                 size="md"
                 sfx="coin"
-                className="flex-1"
+                className="w-full sm:flex-1"
                 ariaLabel="Open Kartik Raut GitHub profile"
               >
-                <GitHubIcon className="w-4 h-4" />
+                <GitHubIcon className="w-4 h-4 shrink-0" />
                 <span>GITHUB</span>
               </PixelButton>
 
@@ -132,9 +132,10 @@ export function ContactPortal({
                 target="_blank"
                 variant="ghost"
                 size="md"
+                className="w-full sm:w-auto"
                 ariaLabel="Open Kartik Raut Hugging Face profile"
               >
-                <HuggingFaceIcon className="w-4 h-4 text-accent" />
+                <HuggingFaceIcon className="w-4 h-4 text-accent shrink-0" />
                 <span>HUGGING FACE</span>
               </PixelButton>
             </div>

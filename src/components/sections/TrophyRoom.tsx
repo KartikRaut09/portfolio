@@ -14,7 +14,7 @@ export function TrophyRoom({
   return (
     <section
       id="achievements"
-      className="py-20 sm:py-24 bg-bg-alt border-y-[4px] border-border-pixel scroll-mt-16"
+      className="py-16 sm:py-24 w-full max-w-full overflow-x-clip bg-bg-alt border-y-[4px] border-border-pixel scroll-mt-16"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-12">
         <Reveal>

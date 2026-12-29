@@ -45,7 +45,7 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
   return (
     <section
       id="home"
-      className="relative min-h-[92vh] pt-24 flex flex-col justify-between overflow-hidden border-b-[4px] border-border-pixel"
+      className="relative w-full max-w-full min-h-[88svh] sm:min-h-[92vh] pt-20 sm:pt-24 flex flex-col justify-between overflow-hidden border-b-[4px] border-border-pixel"
     >
       {/* Dual Cross-Fading 8-Bit World Backdrops with Smooth Parallax + Ken Burns */}
       <div
@@ -94,35 +94,37 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
       </div>
 
       {/* Foreground Title Screen */}
-      <div className="relative z-10 flex-1 flex items-center py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full grid lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-8 space-y-6">
+      <div className="relative z-10 flex-1 flex items-center py-8 sm:py-12 w-full">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <div className="lg:col-span-8 space-y-5 sm:space-y-6 min-w-0">
             {/* Status Chip */}
             <div
-              className="inline-flex flex-wrap items-center gap-2 pixel-panel-sm px-3 py-1.5 animate-hero-enter"
+              className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 pixel-panel-sm px-3 py-1.5 max-w-full animate-hero-enter"
               style={{ animationDelay: "60ms" }}
             >
-              <span className="w-2.5 h-2.5 bg-emerald-pixel animate-pixel-blink" />
-              <span className="font-pixel text-[9px] sm:text-[10px] text-emerald-pixel">
-                IMMEDIATE JOINER
+              <span className="inline-flex items-center gap-2">
+                <span className="w-2.5 h-2.5 bg-emerald-pixel animate-pixel-blink shrink-0" />
+                <span className="font-pixel text-[9px] sm:text-[10px] text-emerald-pixel">
+                  IMMEDIATE JOINER
+                </span>
               </span>
-              <span className="text-ink-muted font-mono text-xs">|</span>
+              <span className="hidden sm:inline text-ink-muted font-mono text-xs">|</span>
               <span className="inline-flex items-center gap-1 text-[11px] font-mono text-ink-muted">
-                <MapPin className="w-3.5 h-3.5 text-accent" />
+                <MapPin className="w-3.5 h-3.5 text-accent shrink-0" />
                 {profile.location}
               </span>
             </div>
 
             {/* Pixel Headline */}
             <div
-              className="space-y-3 animate-hero-enter"
+              className="space-y-3 animate-hero-enter min-w-0"
               style={{ animationDelay: "160ms" }}
             >
-              <p className="font-pixel text-[10px] sm:text-xs text-cyan-pixel tracking-widest uppercase flex items-center gap-2">
-                <Sparkles className="w-3.5 h-3.5 text-accent animate-bounce-soft" />
+              <p className="font-pixel text-[9px] sm:text-xs text-cyan-pixel tracking-wider uppercase flex items-center gap-2">
+                <Sparkles className="w-3.5 h-3.5 text-accent animate-bounce-soft shrink-0" />
                 <span>PLAYER 1 READY — WORLD 2026</span>
               </p>
-              <h1 className="font-pixel text-3xl sm:text-5xl lg:text-[52px] leading-[1.2] text-ink drop-shadow-[4px_4px_0_var(--world-shadow)]">
+              <h1 className="font-pixel text-[24px] sm:text-5xl lg:text-[52px] leading-[1.28] sm:leading-[1.2] text-ink drop-shadow-[3px_3px_0_var(--world-shadow)] sm:drop-shadow-[4px_4px_0_var(--world-shadow)] break-words">
                 {profile.name.toUpperCase()}
               </h1>
               <p className="font-mono text-sm sm:text-lg font-bold text-accent tracking-wide">
@@ -132,7 +134,7 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
 
             {/* Summary Box */}
             <p
-              className="pixel-panel px-5 py-4 text-sm sm:text-base text-ink leading-relaxed max-w-2xl animate-hero-enter"
+              className="pixel-panel px-4 sm:px-5 py-3.5 sm:py-4 text-sm sm:text-base text-ink leading-relaxed max-w-2xl animate-hero-enter"
               style={{ animationDelay: "260ms" }}
             >
               {profile.summary}
@@ -140,40 +142,43 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
 
             {/* Primary Action Buttons */}
             <div
-              className="flex flex-wrap items-center gap-3 pt-1 animate-hero-enter"
+              className="grid grid-cols-1 min-[360px]:grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3 pt-1 animate-hero-enter"
               style={{ animationDelay: "360ms" }}
             >
               <PixelButton
                 href="/resume.pdf"
                 target="_blank"
                 variant="amber"
-                size="lg"
+                size="md"
                 sfx="coin"
+                className="w-full sm:w-auto sm:px-5 sm:py-3"
                 ariaLabel="View Resume PDF"
               >
-                <FileText className="w-4 h-4" />
+                <FileText className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
                 <span>VIEW RESUME</span>
               </PixelButton>
 
               <PixelButton
                 href="#projects"
                 variant="cyan"
-                size="lg"
+                size="md"
                 sfx="warp"
+                className="w-full sm:w-auto sm:px-5 sm:py-3"
                 ariaLabel="Explore top 8 ranked projects"
               >
-                <Swords className="w-4 h-4" />
-                <span>EXPLORE QUESTS</span>
+                <Swords className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
+                <span>QUESTS</span>
               </PixelButton>
 
               <PixelButton
                 href={profile.github}
                 target="_blank"
                 variant="ghost"
-                size="lg"
+                size="md"
+                className="w-full sm:w-auto sm:px-5 sm:py-3"
                 ariaLabel="Open Kartik Raut GitHub profile"
               >
-                <GitHubIcon className="w-4 h-4" />
+                <GitHubIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
                 <span>GITHUB</span>
               </PixelButton>
 
@@ -181,10 +186,11 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
                 href={profile.linkedin}
                 target="_blank"
                 variant="ghost"
-                size="lg"
+                size="md"
+                className="w-full sm:w-auto sm:px-5 sm:py-3"
                 ariaLabel="Open Kartik Raut LinkedIn profile"
               >
-                <LinkedInIcon className="w-4 h-4 text-cyan-pixel" />
+                <LinkedInIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-pixel shrink-0" />
                 <span>LINKEDIN</span>
               </PixelButton>
             </div>
@@ -247,7 +253,7 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
 
       {/* Moving Retro Marquee Ticker Ribbon */}
       <div
-        className="relative z-10 border-t-[3px] border-border-pixel bg-surface/95 py-2.5 overflow-hidden select-none"
+        className="relative z-10 w-full max-w-full border-t-[3px] border-border-pixel bg-surface/95 py-2.5 overflow-hidden select-none"
         aria-hidden="true"
       >
         <div className="animate-marquee flex items-center gap-8 font-pixel text-[9px] sm:text-[10px] text-accent">

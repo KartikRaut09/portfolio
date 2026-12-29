@@ -60,7 +60,7 @@ export function HudBar({ profile }: { profile: ProfileData }) {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 border-b-[3px] border-border-pixel bg-bg/92 backdrop-blur-sm">
+      <header className="fixed top-0 left-0 right-0 w-full max-w-full z-50 border-b-[3px] border-border-pixel bg-bg/92 backdrop-blur-sm overflow-x-clip">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
           {/* Left Player Badge */}
           <a

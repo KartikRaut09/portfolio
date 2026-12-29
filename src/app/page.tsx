@@ -32,11 +32,11 @@ export default async function Home() {
   const repoCount = github.user?.public_repos ?? 20;
 
   return (
-    <div className="min-h-screen flex flex-col relative">
+    <div className="min-h-screen w-full max-w-full overflow-x-clip flex flex-col relative">
       <AmbientSky />
       <HudBar profile={profile} />
 
-      <main className="flex-1 relative z-10">
+      <main className="flex-1 w-full max-w-full overflow-x-clip relative z-10">
         <HeroWorld
           profile={profile}
           repoCount={repoCount}

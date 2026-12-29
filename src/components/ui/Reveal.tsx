@@ -45,13 +45,11 @@ export function Reveal({
   }, []);
 
   const initialTransform =
-    direction === "left"
-      ? "translate3d(-28px, 0, 0)"
-      : direction === "right"
-        ? "translate3d(28px, 0, 0)"
-        : direction === "scale"
-          ? "scale(0.94)"
-          : "translate3d(0, 26px, 0)";
+    direction === "scale"
+      ? "scale(0.95)"
+      : direction === "left" || direction === "right"
+        ? "translate3d(0, 20px, 0)"
+        : "translate3d(0, 24px, 0)";
 
   return (
     <div
@@ -62,7 +60,7 @@ export function Reveal({
         transition: `opacity 680ms cubic-bezier(0.22, 1, 0.36, 1) ${delay}ms, transform 680ms cubic-bezier(0.22, 1, 0.36, 1) ${delay}ms`,
         willChange: visible ? "auto" : "transform, opacity",
       }}
-      className={className}
+      className={`min-w-0 ${className}`}
     >
       {children}
     </div>

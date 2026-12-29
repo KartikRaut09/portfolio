@@ -37,7 +37,7 @@ export function QuestBoard({ projects }: { projects: ProjectItem[] }) {
   return (
     <section
       id="projects"
-      className="py-20 sm:py-24 bg-bg-alt border-y-[4px] border-border-pixel scroll-mt-16"
+      className="py-16 sm:py-24 w-full max-w-full overflow-x-clip bg-bg-alt border-y-[4px] border-border-pixel scroll-mt-16"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Press_Start_2P } from "next/font/google";
 import "./globals.css";
 import { WorldProvider } from "@/components/providers/WorldProvider";
@@ -19,6 +19,13 @@ const pressStart = Press_Start_2P({
   weight: "400",
   subsets: ["latin"],
 });
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  themeColor: "#0e0c22",
+};
 
 export function generateMetadata(): Metadata {
   const profile = getProfileData();
