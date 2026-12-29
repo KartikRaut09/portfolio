@@ -45,7 +45,7 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
   return (
     <section
       id="home"
-      className="relative w-full max-w-full min-h-[88svh] sm:min-h-[92vh] pt-20 sm:pt-24 flex flex-col justify-between overflow-hidden border-b-[4px] border-border-pixel"
+      className="relative w-full max-w-full min-h-[74svh] lg:min-h-[80vh] pt-16 sm:pt-20 pb-0 flex flex-col justify-between overflow-hidden border-b-[4px] border-border-pixel"
     >
       {/* Dual Cross-Fading 8-Bit World Backdrops with Smooth Parallax + Ken Burns */}
       <div
@@ -78,8 +78,8 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
 
         {/* Readability Overlay + Subtle Scanlines + Bottom Fade */}
         <div className="hero-overlay absolute inset-0" />
-        <div className="pixel-scanlines absolute inset-0 opacity-35" />
-        <div className="hero-bottom-fade absolute inset-x-0 bottom-0 h-32" />
+        <div className="pixel-scanlines absolute inset-0 opacity-15" />
+        <div className="hero-bottom-fade absolute inset-x-0 bottom-0 h-16" />
 
         {/* Subtle Twinkling Pixel Stars (visible mostly in night mode) */}
         <span className="theme-only-night absolute top-[18%] left-[12%] w-1.5 h-1.5 bg-cyan-pixel animate-pixel-twinkle" />
@@ -94,9 +94,9 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
       </div>
 
       {/* Foreground Title Screen */}
-      <div className="relative z-10 flex-1 flex items-center py-8 sm:py-12 w-full">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          <div className="lg:col-span-8 space-y-5 sm:space-y-6 min-w-0">
+      <div className="relative z-10 flex-1 flex items-center py-6 sm:py-10 w-full">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full grid lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+          <div className="lg:col-span-8 space-y-4 sm:space-y-5 min-w-0">
             {/* Status Chip */}
             <div
               className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 pixel-panel-sm px-3 py-1.5 max-w-full animate-hero-enter"
@@ -134,7 +134,7 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
 
             {/* Summary Box */}
             <p
-              className="pixel-panel px-4 sm:px-5 py-3.5 sm:py-4 text-sm sm:text-base text-ink leading-relaxed max-w-2xl animate-hero-enter"
+              className="pixel-panel bg-surface/92 px-4 sm:px-5 py-3.5 text-sm sm:text-base text-ink leading-relaxed max-w-2xl animate-hero-enter"
               style={{ animationDelay: "260ms" }}
             >
               {profile.summary}
@@ -251,9 +251,9 @@ export function HeroWorld({ profile, repoCount, projectCount }: HeroWorldProps) 
         </div>
       </div>
 
-      {/* Moving Retro Marquee Ticker Ribbon */}
+        {/* Moving Retro Marquee Ticker Ribbon */}
       <div
-        className="relative z-10 w-full max-w-full border-t-[3px] border-border-pixel bg-surface/95 py-2.5 overflow-hidden select-none"
+        className="relative z-10 w-full max-w-full border-t-[3px] border-border-pixel bg-surface py-2.5 overflow-hidden select-none"
         aria-hidden="true"
       >
         <div className="animate-marquee flex items-center gap-8 font-pixel text-[9px] sm:text-[10px] text-accent">

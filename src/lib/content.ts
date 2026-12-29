@@ -50,7 +50,7 @@ export interface ProjectItem {
   title: string;
   subtitle: string;
   date: string;
-  tier: "S-RANK" | "A-RANK" | "B-RANK";
+  tier: "FLAGSHIP" | "CORE AI" | "APPLIED";
   featured: boolean;
   biome: string;
   image?: string;

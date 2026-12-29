@@ -37,9 +37,9 @@
   --world-coral: #ff5e7e;
   --world-hero-overlay: linear-gradient(
     90deg,
-    rgba(14, 12, 34, 0.92) 0%,
-    rgba(14, 12, 34, 0.72) 48%,
-    rgba(14, 12, 34, 0.25) 100%
+    rgba(14, 12, 34, 0.72) 0%,
+    rgba(14, 12, 34, 0.36) 50%,
+    rgba(14, 12, 34, 0.08) 100%
   );
   --world-hero-bottom: linear-gradient(180deg, rgba(14, 12, 34, 0) 0%, #0e0c22 100%);
   --world-grid-dot: rgba(77, 238, 234, 0.08);
@@ -62,9 +62,9 @@
   --world-coral: #be3455;
   --world-hero-overlay: linear-gradient(
     90deg,
-    rgba(255, 239, 212, 0.9) 0%,
-    rgba(255, 232, 194, 0.68) 48%,
-    rgba(255, 220, 170, 0.12) 100%
+    rgba(255, 239, 212, 0.7) 0%,
+    rgba(255, 232, 194, 0.32) 48%,
+    rgba(255, 220, 170, 0.05) 100%
   );
   --world-hero-bottom: linear-gradient(180deg, rgba(246, 226, 194, 0) 0%, #f6e2c2 100%);
   --world-grid-dot: rgba(150, 78, 36, 0.1);
@@ -73,6 +73,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-bottom: 5.5rem;
   overflow-x: clip;
   max-width: 100%;
 }

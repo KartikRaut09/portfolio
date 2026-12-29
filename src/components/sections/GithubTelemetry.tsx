@@ -63,10 +63,10 @@ export function GithubTelemetry({
               </div>
               <div className="pixel-panel-sm p-3 text-center">
                 <div className="font-pixel text-lg text-accent">
-                  {data.user?.followers ?? 0}
+                  {data.languages.length || 5}
                 </div>
                 <div className="text-[10px] font-mono text-ink-muted mt-1 uppercase">
-                  Followers
+                  {data.user && data.user.followers > 0 ? "Languages" : "Core Stacks"}
                 </div>
               </div>
             </div>
@@ -148,14 +148,18 @@ export function GithubTelemetry({
                           {repo.language}
                         </span>
                       )}
-                      <span className="inline-flex items-center gap-1">
-                        <Star className="w-3.5 h-3.5 text-accent" />
-                        {repo.stargazers_count}
-                      </span>
-                      <span className="inline-flex items-center gap-1">
-                        <GitFork className="w-3.5 h-3.5" />
-                        {repo.forks_count}
-                      </span>
+                      {repo.stargazers_count > 0 && (
+                        <span className="inline-flex items-center gap-1">
+                          <Star className="w-3.5 h-3.5 text-accent" />
+                          {repo.stargazers_count}
+                        </span>
+                      )}
+                      {repo.forks_count > 0 && (
+                        <span className="inline-flex items-center gap-1">
+                          <GitFork className="w-3.5 h-3.5" />
+                          {repo.forks_count}
+                        </span>
+                      )}
                     </div>
                     <span>
                       {new Date(repo.pushed_at).toLocaleDateString("en-US", {

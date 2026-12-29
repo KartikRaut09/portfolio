@@ -10,7 +10,7 @@ export function Footer({ profile }: { profile: ProfileData }) {
   const { playSfx } = useWorld();
 
   return (
-    <footer className="border-t-[3px] border-border-pixel bg-bg-alt pb-24 md:pb-8 pt-10 w-full max-w-full overflow-x-clip">
+    <footer className="border-t-[3px] border-border-pixel bg-bg-alt pb-28 md:pb-8 pt-10 w-full max-w-full overflow-x-clip">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="text-center md:text-left">
           <div className="font-pixel text-xs text-accent mb-2">

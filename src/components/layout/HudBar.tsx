@@ -226,10 +226,10 @@ export function HudBar({ profile }: { profile: ProfileData }) {
         </div>
       </header>
 
-      {/* Bottom Compact Warp Bar (Mobile Only) */}
+      {/* Bottom Compact Warp Bar (Mobile Only) — Solid Opaque to Prevent Text Bleed */}
       <nav
         aria-label="Mobile quick navigation"
-        className="fixed bottom-0 left-0 right-0 z-40 md:hidden border-t-[3px] border-border-pixel bg-bg/95 backdrop-blur-sm"
+        className="fixed bottom-0 left-0 right-0 z-50 md:hidden border-t-[3px] border-border-pixel bg-bg shadow-[0_-4px_0_var(--world-shadow)]"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
       >
         <div className="grid grid-cols-6 gap-0.5 px-1 py-1.5">

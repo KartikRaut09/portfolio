@@ -10,12 +10,12 @@ import { Reveal } from "@/components/ui/Reveal";
 import { useWorld } from "@/components/providers/WorldProvider";
 import type { ProjectItem } from "@/lib/content";
 
-type Filter = "ALL" | "S-RANK" | "A-RANK" | "B-RANK";
+type Filter = "ALL" | "FLAGSHIP" | "CORE AI" | "APPLIED";
 
 const TIER_STYLES: Record<ProjectItem["tier"], string> = {
-  "S-RANK": "bg-accent text-accent-ink border-shadow-pixel",
-  "A-RANK": "bg-cyan-pixel text-[#09121a] border-shadow-pixel",
-  "B-RANK": "bg-emerald-pixel text-[#06180d] border-shadow-pixel",
+  FLAGSHIP: "bg-accent text-accent-ink border-shadow-pixel",
+  "CORE AI": "bg-cyan-pixel text-[#09121a] border-shadow-pixel",
+  APPLIED: "bg-emerald-pixel text-[#06180d] border-shadow-pixel",
 };
 
 export function QuestBoard({ projects }: { projects: ProjectItem[] }) {
@@ -29,9 +29,9 @@ export function QuestBoard({ projects }: { projects: ProjectItem[] }) {
 
   const counts = {
     ALL: projects.length,
-    "S-RANK": projects.filter((p) => p.tier === "S-RANK").length,
-    "A-RANK": projects.filter((p) => p.tier === "A-RANK").length,
-    "B-RANK": projects.filter((p) => p.tier === "B-RANK").length,
+    FLAGSHIP: projects.filter((p) => p.tier === "FLAGSHIP").length,
+    "CORE AI": projects.filter((p) => p.tier === "CORE AI").length,
+    APPLIED: projects.filter((p) => p.tier === "APPLIED").length,
   };
 
   return (
@@ -56,7 +56,7 @@ export function QuestBoard({ projects }: { projects: ProjectItem[] }) {
             role="group"
             aria-label="Filter projects by rank"
           >
-            {(["ALL", "S-RANK", "A-RANK", "B-RANK"] as Filter[]).map((tab) => {
+            {(["ALL", "FLAGSHIP", "CORE AI", "APPLIED"] as Filter[]).map((tab) => {
               const active = filter === tab;
               return (
                 <button
