@@ -1,42 +1,48 @@
-# Kartik Raut — AI/ML Engineer Portfolio
+# Kartik Raut — 8-Bit Worlds AI Engineer Portfolio
 
-**🌐 Live Demo:** [https://portfolio-o52j.vercel.app/](https://portfolio-o52j.vercel.app/)
+**Live Site:** [https://portfolio-o52j.vercel.app/](https://portfolio-o52j.vercel.app/)
 
-A premium, terminal-themed portfolio designed for an AI/ML Engineer specializing in Large Language Models, RAG, and Agentic Systems. Built with Next.js, React, Tailwind CSS, and Framer Motion.
+A retro 8-bit / 16-bit Fantasy & Sci-Fi pixel-art portfolio for **Kartik Raut** (AI Engineer — GenAI, LLM Agents, RAG, Python Backend), built with Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, and a Web Audio API chiptune SFX engine.
 
-## 🚀 Features
-- **Terminal IDE Aesthetic**: A modern, hacker-style interface showcasing an underlying focus on AI, infrastructure, and backend systems.
-- **Dynamic Content Management**: Data (projects, skills, experience, achievements) is managed seamlessly via structured JSON and MDX in the `/content` directory, preventing hardcoding.
-- **Git-Timeline Experience**: Custom scroll timeline visualizing professional experience as git branches and commits.
-- **Responsive Architecture**: Fully optimized for mobile with a custom bottom navigation bar and desktop sidebar.
-- **Dark Mode Native**: Implemented with precise `#111` backgrounds, `#f97316` (orange) primary accents, glassmorphism, and glowing hover states.
+## Features
+- **Dual 8-Bit Worlds Theme:** Toggle between **Night / Sci-Fi** and **Day / Fantasy Sunset** modes right in the top HUD bar, with custom cross-fading pixel art hero backdrops.
+- **Retro Chiptune Sound Effects (Default Muted):** Lightweight Web Audio API hover/click/coin/warp SFX with a dedicated HUD mute toggle (always muted on initial load).
+- **Top 8 Ranked Projects (Quest Board):** Filterable `S-RANK`, `A-RANK`, and `B-RANK` project cards with bespoke pixel-art biome banners for the top 3 flagship projects (`DeskMind`, `CloudEdge`, `Documentation Analyzer`) linked directly to GitHub, Vercel demos, and Hugging Face.
+- **Live Server-Side GitHub Telemetry:** Cached hourly (`next: { revalidate: 3600 }`) via Next.js Server Components with optional `GITHUB_TOKEN` support — zero client rate-limit exhaustion and clean fallback handling.
+- **LinkedIn & Guild Portal:** Branded LinkedIn & GitHub profile cards, custom 8-bit OpenGraph preview card for LinkedIn sharing, one-click Copy Email button, and Resume PDF link.
+- **Privacy First:** Personal phone number is intentionally excluded from public `content/` JSON and UI, enforced by `npm run validate:content`.
+- **Single Source of Truth:** All portfolio content lives in strictly typed JSON files under `content/`.
 
-## 💻 Tech Stack
-- Next.js (App Router)
-- React
-- Tailwind CSS
-- Framer Motion
-- Lucide React & React Icons
+## Tech Stack
+- Next.js 16 (App Router) & React 19
+- TypeScript 5
+- Tailwind CSS v4 (`Press Start 2P`, `Geist`, `Geist Mono`)
+- Lucide React & custom pixel SVG icons
+- Web Audio API (zero external audio files)
 
-## 🛠️ Local Development
-To run this project locally:
+## Local Development
+```bash
+npm install
+npm run validate:content
+npm run dev
+```
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/KartikRaut09/portfolio.git
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
+Visit `http://localhost:3000`.
 
-Visit `http://localhost:3000` to view the site.
+### Optional Environment Variable
+Create `.env.local` with a read-only GitHub token to raise API rate limits:
+```bash
+GITHUB_TOKEN=your_github_token_here
+```
 
-## 📬 Contact
+## Scripts
+- `npm run dev` — Start dev server
+- `npm run validate:content` — Validate all `content/*.json` files and privacy check
+- `npm run lint` — Run ESLint
+- `npm run build` — Production build
+
+## Contact
 - [LinkedIn](https://www.linkedin.com/in/kartik-raut-155186203)
 - [GitHub](https://github.com/KartikRaut09)
+- [Hugging Face](https://huggingface.co/kartikraut09)
 - [Email](mailto:kartikrautsr12@gmail.com)

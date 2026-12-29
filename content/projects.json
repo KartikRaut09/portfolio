@@ -1,0 +1,163 @@
+[
+  {
+    "rank": 1,
+    "slug": "deskmind",
+    "title": "DeskMind",
+    "subtitle": "Support Ticket & Account Health Tool",
+    "date": "Aug 2026",
+    "tier": "S-RANK",
+    "featured": true,
+    "biome": "desk",
+    "image": "/images/biome-deskmind.jpg",
+    "summary": "AI-powered support ticket triage and account briefing platform combining TF-IDF retrieval, Groq LLM assistance, and strict deterministic guardrails.",
+    "highlights": [
+      "Automated triage and account briefings using TF-IDF search over 9 manuals, covering a 500-ticket eval set and 50 customer profiles.",
+      "Enforced JSON schema validation, deterministic escalation rules, and verbatim evidence checks on model output.",
+      "Verified behavior with 71 unit/regression tests plus a 12-case evaluation harness; shipped in a Streamlit UI."
+    ],
+    "metrics": ["500 TICKETS", "71 TESTS", "12-CASE EVAL"],
+    "technologies": ["Pydantic", "scikit-learn", "pytest", "Groq LLM", "Streamlit"],
+    "github": "https://github.com/KartikRaut09/DeskMind---AI-Support-TAM-Portal",
+    "demo": "https://desk-mind-ai-support-tam-portal-ten.vercel.app",
+    "demoLabel": "Live Demo"
+  },
+  {
+    "rank": 2,
+    "slug": "cloudedge",
+    "title": "CloudEdge",
+    "subtitle": "Multi-Agent Cloud Crisis Simulator",
+    "date": "Apr 2026",
+    "tier": "S-RANK",
+    "featured": true,
+    "biome": "cloud",
+    "image": "/images/biome-cloudedge.jpg",
+    "summary": "Meta × Scaler PyTorch OpenEnv Grand Finale project: a GRPO fine-tuned Qwen2.5-0.5B controller balancing latency, cost, and sustainability across 7 cloud crisis scenarios.",
+    "highlights": [
+      "Served a 30-step, 7-scenario simulation through FastAPI where 3 resource, spending, and sustainability roles negotiate.",
+      "Fine-tuned Qwen2.5-0.5B with TRL GRPO, raising average shaped reward ~48% (4.6 to 6.8) over an untrained random baseline.",
+      "Designed a shaped multi-objective reward with anti-reward-hacking penalties and published the model on Hugging Face."
+    ],
+    "metrics": ["+48% REWARD", "0.5B QWEN2.5", "7 SCENARIOS"],
+    "technologies": ["Qwen2.5", "TRL", "GRPO", "OpenEnv", "FastAPI", "Hugging Face"],
+    "github": "https://github.com/KartikRaut09/Cloudedge",
+    "demo": "https://huggingface.co/kartikraut09/ecocloud-grpo-qwen",
+    "demoLabel": "HF Model"
+  },
+  {
+    "rank": 3,
+    "slug": "documentation-analyzer",
+    "title": "Documentation Analyzer",
+    "subtitle": "Intelligent RAG Retrieval Assistant",
+    "date": "Jan 2026",
+    "tier": "S-RANK",
+    "featured": true,
+    "biome": "library",
+    "image": "/images/biome-library.jpg",
+    "summary": "Intelligent crawling agent and cited RAG assistant that ingests PDFs and websites into ChromaDB with rich metadata for grounded question answering.",
+    "highlights": [
+      "Indexed 500+ text chunks from 10+ PDFs and web pages with source, title, section, and type metadata.",
+      "Delivered cited question answering via Llama 3.1 with clear failure messages for crawling and empty databases.",
+      "Built an intelligent crawling agent that ingests websites and files into a ChromaDB vector knowledge base."
+    ],
+    "metrics": ["500+ CHUNKS", "10+ SOURCES", "CITED RAG"],
+    "technologies": ["LangChain", "ChromaDB", "OpenAI Embeddings", "Llama 3.1"],
+    "github": "https://github.com/KartikRaut09/Documentation-Analyzer-with-Intelligent-Crawling-Agent",
+    "demo": "https://documentation-analyzer-with-intelli.vercel.app",
+    "demoLabel": "Live Demo"
+  },
+  {
+    "rank": 4,
+    "slug": "voice-indic-rag",
+    "title": "Voice-Enabled Indic RAG",
+    "subtitle": "Multilingual Speech-to-Answer Pipeline",
+    "date": "Aug 2026",
+    "tier": "A-RANK",
+    "featured": false,
+    "biome": "city",
+    "image": "/images/biome-voicerag.jpg",
+    "summary": "Hackathon voice RAG pipeline for HH Goa 2026 supporting 14 Indic languages across the MSMARCO-XI dataset.",
+    "highlights": [
+      "End-to-end voice pipeline: STT → Query Processing → Retrieval → Reranking → Generation → Guardrails.",
+      "Answers spoken questions with grounded context retrieved from the multilingual MSMARCO-XI corpus."
+    ],
+    "metrics": ["14 LANGUAGES", "VOICE RAG"],
+    "technologies": ["Python", "STT", "RAG", "Reranking", "Guardrails"],
+    "github": "https://github.com/KartikRaut09/Voice-Enabled-RAG-System-HHG"
+  },
+  {
+    "rank": 5,
+    "slug": "urbansense",
+    "title": "UrbanSense",
+    "subtitle": "Geospatial AI Risk Intelligence",
+    "date": "May 2026",
+    "tier": "A-RANK",
+    "featured": false,
+    "biome": "jungle",
+    "image": "/images/biome-urbansense.jpg",
+    "summary": "AI geospatial platform transforming satellite imagery into slum detection, multi-dimensional risk analysis, and growth forecasting.",
+    "highlights": [
+      "Automated slum segmentation with deep learning and multi-factor risk scoring for fire, flood, and accessibility.",
+      "Integrated LSTM time-series growth prediction with interactive geospatial visualizations."
+    ],
+    "metrics": ["SAT IMAGERY", "LSTM FORECAST"],
+    "technologies": ["Python", "PyTorch", "LSTM", "Geospatial AI", "FastAPI"],
+    "github": "https://github.com/KartikRaut09/UrbanSense"
+  },
+  {
+    "rank": 6,
+    "slug": "aadhaar-pulse",
+    "title": "Aadhaar Pulse",
+    "subtitle": "Stress Telemetry & Overload Forecasting",
+    "date": "Sep 2026",
+    "tier": "A-RANK",
+    "featured": false,
+    "biome": "sunset",
+    "image": "/images/biome-aadhaar.jpg",
+    "summary": "Proactive operational intelligence system built for UIDAI Data Hackathon 2026 to predict citizen service centre overload.",
+    "highlights": [
+      "Introduced the Aadhaar Service Stress Index (ASSI) composite metric on official UIDAI transaction datasets.",
+      "Coupled ASSI with scikit-learn ML forecasting to warn of centre overload 30 days ahead using Plotly dashboards."
+    ],
+    "metrics": ["30-DAY LEAD", "UIDAI 2026"],
+    "technologies": ["Python", "scikit-learn", "Plotly", "Jupyter"],
+    "github": "https://github.com/KartikRaut09/Aadhaar-pulse"
+  },
+  {
+    "rank": 7,
+    "slug": "face-verification-chain",
+    "title": "Face ID & Chain Ledger",
+    "subtitle": "Biometric Discovery & Tamper-Evident Anchoring",
+    "date": "Sep 2026",
+    "tier": "B-RANK",
+    "featured": false,
+    "biome": "cyber",
+    "image": "/images/biome-facechain.jpg",
+    "summary": "Automated face detection, web discovery, biometric matching, and cryptographic blockchain evidence pipeline for HH Goa 2026.",
+    "highlights": [
+      "Extracts 512-dimensional neural face embeddings and matches candidates discovered via live web search.",
+      "Anchors verification proofs in a local append-only SHA-256 ledger supporting independent re-verification."
+    ],
+    "metrics": ["512-D EMBED", "SHA-256 LEDGER"],
+    "technologies": ["Python", "Computer Vision", "Biometrics", "Blockchain"],
+    "github": "https://github.com/KartikRaut09/hhgoa-face-verification-blockchain"
+  },
+  {
+    "rank": 8,
+    "slug": "finsight-ai",
+    "title": "FinSight AI",
+    "subtitle": "Financial Analytics & Fraud Detection",
+    "date": "Jul 2026",
+    "tier": "B-RANK",
+    "featured": false,
+    "biome": "cockpit",
+    "image": "/images/biome-finsight.jpg",
+    "summary": "Enterprise data analytics and reporting platform combining fraud detection, customer analytics, and automated BI workflows.",
+    "highlights": [
+      "Built ML pipelines with XGBoost and scikit-learn backed by PostgreSQL 16 for financial risk intelligence.",
+      "Automated Power BI reporting across fraud signals and customer segmentation."
+    ],
+    "metrics": ["POSTGRES 16", "XGBOOST"],
+    "technologies": ["Python", "PostgreSQL", "XGBoost", "scikit-learn", "Power BI"],
+    "github": "https://github.com/KartikRaut09/FinSight-AI"
+  }
+]

@@ -1,16 +1,25 @@
 [
   {
-    "id": "exp-1",
+    "id": "abcoed-2025",
     "role": "AI/ML Engineer Intern",
     "company": "AbCoEd Tech Pvt. Ltd.",
     "location": "Nagpur",
     "startDate": "Dec 2025",
     "endDate": "May 2026",
+    "questName": "InfinoAI Voice Assistant",
+    "metrics": [
+      "1–2s LATENCY",
+      "~40% COST CUT",
+      "7-CAT ROUTING",
+      "3 AUDIO FORMATS",
+      "SQLITE MEMORY"
+    ],
     "highlights": [
-      "**InfinoAI Voice AI (Agentic Product):** Engineered a production real-time voice assistant integrating Groq LLaMA 3.3 70B, Whisper STT/TTS, and an agentic intent-routing pipeline; achieved 1–2s end-to-end latency with consistent multi-turn accuracy.",
-      "**~40% Inference Cost Reduction (LLMOps):** Architected a 7-category intent routing system that eliminated unnecessary LLM calls, reducing inference costs by ~40% and improving response latency.",
-      "**Production Deployment (Docker + Flask + React):** Implemented full voice pipeline and deployed via Dockerized Flask backend with React dashboard.",
-      "**Prompt Engineering & Context Management:** Designed structured prompt templates and context window strategies enabling reliable output format consistency and reduced hallucinations."
+      "Built the complete InfinoAI voice assistant: Flask endpoints, a containerized backend, and a React dashboard.",
+      "Combined Whisper speech recognition with Llama 3.3 70B through Groq, with end-to-end latency of 1–2 seconds.",
+      "Preprocessed 3 audio formats (WebM, Opus, WAV) and saved conversation history in SQLite for multi-turn context.",
+      "Designed 7-category command routing that handled supported requests locally, skipping redundant LLM calls and cutting inference cost by approximately 40%.",
+      "Wrote structured system prompts and response guardrails to reduce incorrect answers; checked edge cases in all 7 categories."
     ]
   }
 ]

@@ -1,21 +1,32 @@
 {
   "name": "Kartik Raut",
+  "handle": "KartikRaut09",
+  "level": 22,
   "email": "kartikrautsr12@gmail.com",
-  "phone": "+91 8767294368",
-  "location": "Nagpur, MH",
+  "location": "Nagpur, Maharashtra, India",
+  "availability": "Immediate Joiner · Open to Relocation Across India",
   "github": "https://github.com/KartikRaut09",
   "linkedin": "https://www.linkedin.com/in/kartik-raut-155186203",
-  "headline": "AI/ML Engineer · LLM & GenAI Specialist · RAG & Agentic Systems",
-  "subtitle": "AI/ML Engineer with production-grade experience building LLM systems, RAG pipelines, agentic AI workflows, and RL-based autonomous agents. Shipped a real-time voice AI product achieving 1–2s latency and ~40% inference cost reduction; published a GRPO RL multi-agent system on HuggingFace Spaces.",
-  "about": [
-    "Proficient in the full MLOps lifecycle: data ingestion → model training → vector indexing → FastAPI/Docker deployment.",
-    "Hackathon Finalist — Meta × Scaler PyTorch (31,000+ registrants) and Claude Solve-A-Thon IIIT Nagpur (Top 50/650+)."
-  ],
+  "huggingface": "https://huggingface.co/kartikraut09",
+  "siteUrl": "https://portfolio-o52j.vercel.app",
+  "role": "AI Engineer",
+  "headline": "AI Engineer | GenAI, LLM Agents, RAG, Python Backend",
+  "summary": "AI Engineer building production GenAI products end to end — LLM agents, RAG systems, and Python backends. Immediate joiner, open to relocation across India.",
   "education": {
-    "university": "GH Raisoni University, Amravati",
-    "degree": "Bachelor of Technology in Artificial Intelligence",
-    "duration": "Aug 2022 – May 2026",
-    "cgpa": "7.5 / 10.0",
-    "coursework": ["Machine Learning", "Deep Learning", "NLP", "Statistics & Probability", "Data Structures & Algorithms", "DBMS", "Computer Networks"]
+    "university": "GH Raisoni University",
+    "location": "Nagpur, Maharashtra",
+    "degree": "B.Tech in Artificial Intelligence",
+    "duration": "Oct 2022 – Jun 2026",
+    "cgpa": "7.61 / 10",
+    "coursework": [
+      "Data Structures & Algorithms",
+      "OOP",
+      "DBMS",
+      "SDLC",
+      "Machine Learning",
+      "NLP",
+      "Computer Vision",
+      "Probability & Statistics"
+    ]
   }
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Press_Start_2P } from "next/font/google";
 import "./globals.css";
+import { WorldProvider } from "@/components/providers/WorldProvider";
 import { getProfileData } from "@/lib/content";
 
 const geistSans = Geist({
@@ -13,32 +14,35 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export async function generateMetadata(): Promise<Metadata> {
+const pressStart = Press_Start_2P({
+  variable: "--font-press-start",
+  weight: "400",
+  subsets: ["latin"],
+});
+
+export function generateMetadata(): Metadata {
   const profile = getProfileData();
-  const url = "https://portfolio-o52j.vercel.app";
+  const title = `${profile.name} — ${profile.role} | GenAI, LLM Agents & RAG`;
 
   return {
-    title: `${profile.name} - ${profile.headline.split("·")[0].trim()}`,
-    description: profile.subtitle,
-    metadataBase: new URL(url),
+    title,
+    description: profile.summary,
+    metadataBase: new URL(profile.siteUrl),
     openGraph: {
-      title: `${profile.name} - AI/ML Engineer`,
-      description: profile.subtitle,
-      url: url,
+      title,
+      description: profile.summary,
+      url: profile.siteUrl,
       siteName: `${profile.name} Portfolio`,
       locale: "en_US",
       type: "website",
     },
     twitter: {
       card: "summary_large_image",
-      title: `${profile.name} - AI/ML Engineer`,
-      description: profile.subtitle,
+      title,
+      description: profile.summary,
     },
   };
 }
-
-import { AIAssistant } from "@/components/ui/ai-assistant";
-import { RecruiterMode } from "@/components/ui/recruiter-mode";
 
 export default function RootLayout({
   children,
@@ -48,12 +52,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} dark antialiased scroll-smooth`}
+      data-theme="night"
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable} ${pressStart.variable} antialiased`}
     >
-      <body className="min-h-screen bg-background text-foreground font-sans">
-        {children}
-        <AIAssistant />
-        <RecruiterMode />
+      <body className="min-h-screen font-sans">
+        <WorldProvider>{children}</WorldProvider>
       </body>
     </html>
   );

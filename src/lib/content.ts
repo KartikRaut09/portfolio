@@ -1,58 +1,113 @@
-import fs from 'fs';
-import path from 'path';
-import matter from 'gray-matter';
+import fs from "fs";
+import path from "path";
 
-const contentDir = path.join(process.cwd(), 'content');
-
-export function getProfileData() {
-  const filePath = path.join(contentDir, 'profile.json');
-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+export interface ProfileData {
+  name: string;
+  handle: string;
+  level: number;
+  email: string;
+  location: string;
+  availability: string;
+  github: string;
+  linkedin: string;
+  huggingface: string;
+  siteUrl: string;
+  role: string;
+  headline: string;
+  summary: string;
+  education: {
+    university: string;
+    location: string;
+    degree: string;
+    duration: string;
+    cgpa: string;
+    coursework: string[];
+  };
 }
 
-export function getExperienceData() {
-  const filePath = path.join(contentDir, 'experience.json');
-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+export interface ExperienceItem {
+  id: string;
+  role: string;
+  company: string;
+  location: string;
+  startDate: string;
+  endDate: string;
+  questName: string;
+  metrics: string[];
+  highlights: string[];
 }
 
-export function getSkillsData() {
-  const filePath = path.join(contentDir, 'skills.json');
-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+export interface SkillGroup {
+  id: string;
+  category: string;
+  icon: "code" | "sparkles" | "cpu" | "rocket" | "database";
+  items: string[];
 }
 
-export function getAchievementsData() {
-  const filePath = path.join(contentDir, 'achievements.json');
-  if (!fs.existsSync(filePath)) return [];
-  const fileContents = fs.readFileSync(filePath, 'utf8');
-  return JSON.parse(fileContents);
+export interface ProjectItem {
+  rank: number;
+  slug: string;
+  title: string;
+  subtitle: string;
+  date: string;
+  tier: "S-RANK" | "A-RANK" | "B-RANK";
+  featured: boolean;
+  biome: string;
+  image?: string;
+  summary: string;
+  highlights: string[];
+  metrics: string[];
+  technologies: string[];
+  github: string;
+  demo?: string;
+  demoLabel?: string;
 }
 
-export function getSocialsData() {
-  const filePath = path.join(contentDir, 'socials.json');
-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+export interface AchievementItem {
+  title: string;
+  organization: string;
+  year: string;
+  tier: "gold" | "silver";
+  description: string;
 }
 
-export function getAllProjects() {
-  const projectsDir = path.join(contentDir, 'projects');
-  if (!fs.existsSync(projectsDir)) return [];
-  
-  const fileNames = fs.readdirSync(projectsDir);
-  const projects = fileNames
-    .filter((fileName) => fileName.endsWith('.md') || fileName.endsWith('.mdx'))
-    .map((fileName) => {
-      const slug = fileName.replace(/\.mdx?$/, '');
-      const fullPath = path.join(projectsDir, fileName);
-      const fileContents = fs.readFileSync(fullPath, 'utf8');
-      const { data, content } = matter(fileContents);
-      return {
-        slug,
-        ...data,
-        content,
-      };
-    });
-  return projects;
+export interface CertificationItem {
+  title: string;
+  issuer: string;
+  date: string;
+  badge: string;
 }
 
-export function getProjectBySlug(slug: string) {
-  const projects = getAllProjects();
-  return projects.find((project) => project.slug === slug);
+const contentDir = path.join(process.cwd(), "content");
+
+function readJson<T>(fileName: string): T {
+  const filePath = path.join(contentDir, fileName);
+  return JSON.parse(fs.readFileSync(filePath, "utf8")) as T;
+}
+
+export function getProfileData(): ProfileData {
+  return readJson<ProfileData>("profile.json");
+}
+
+export function getExperienceData(): ExperienceItem[] {
+  return readJson<ExperienceItem[]>("experience.json");
+}
+
+export function getSkillsData(): SkillGroup[] {
+  return readJson<SkillGroup[]>("skills.json");
+}
+
+export function getAllProjects(): ProjectItem[] {
+  return readJson<ProjectItem[]>("projects.json")
+    .slice()
+    .sort((a, b) => a.rank - b.rank)
+    .slice(0, 8);
+}
+
+export function getAchievementsData(): AchievementItem[] {
+  return readJson<AchievementItem[]>("achievements.json");
+}
+
+export function getCertificationsData(): CertificationItem[] {
+  return readJson<CertificationItem[]>("certifications.json");
 }

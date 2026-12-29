@@ -1,22 +1,32 @@
 [
   {
-    "category": "Languages & Databases",
-    "items": ["Python", "SQL", "JavaScript", "React", "ChromaDB", "FAISS", "PostgreSQL", "AWS"]
+    "id": "languages",
+    "category": "Languages",
+    "icon": "code",
+    "items": ["Python", "SQL", "JavaScript"]
   },
   {
-    "category": "Frameworks",
-    "items": ["PyTorch", "TensorFlow", "scikit-learn", "LangChain", "LangGraph", "HuggingFace Transformers", "XGBoost", "LightGBM", "Pandas", "NumPy"]
+    "id": "genai",
+    "category": "GenAI",
+    "icon": "sparkles",
+    "items": ["LLMs", "RAG", "LangChain", "Agents", "Fine-Tuning", "GRPO", "Prompt Engineering"]
   },
   {
-    "category": "Dev Tools",
-    "items": ["FastAPI", "Flask", "Docker", "Git/GitHub", "REST APIs", "Streamlit", "Plotly", "Matplotlib", "Seaborn"]
+    "id": "core",
+    "category": "Core ML",
+    "icon": "cpu",
+    "items": ["Deep Learning", "Neural Networks", "NLP", "PyTorch", "TensorFlow", "scikit-learn"]
   },
   {
-    "category": "AI Specializations",
-    "items": ["RAG", "Prompt Engineering", "Agentic Pipelines", "Finetuning (TRL/LoRA)", "Embedding Generation", "Groq API", "Whisper STT/TTS", "Context Window Management", "GRPO RL", "Q-learning", "U-Net", "LSTM"]
+    "id": "delivery",
+    "category": "Delivery",
+    "icon": "rocket",
+    "items": ["FastAPI", "Flask", "REST APIs", "Docker", "pytest", "Git", "SQLite", "React", "Streamlit", "Hugging Face"]
   },
   {
-    "category": "MLOps & LLMOps",
-    "items": ["Vector DB Design", "Inference Optimization", "CI/CD for ML", "LLMOps", "Intent Routing", "Docker Deployment"]
+    "id": "data",
+    "category": "Data",
+    "icon": "database",
+    "items": ["Pandas", "NumPy", "Preprocessing", "Feature Engineering", "Evaluation Metrics"]
   }
 ]
